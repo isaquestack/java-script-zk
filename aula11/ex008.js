@@ -1,1 +1,1 @@
-console.console.log('O console funcionou corretanebt!');
+console.log('O console funcionou corretanebt!');
